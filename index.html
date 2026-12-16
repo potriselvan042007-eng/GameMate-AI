@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
+
+  <title>GameMate AI | Your Gaming Companion</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="brand">
+        <div class="brand-icon">🎮</div>
+        <div>
+          <h2>GameMate<span> AI</span></h2>
+          <small>YOUR GAMING COMPANION</small>
+        </div>
+      </div>
+
+      <div class="side-label">MENU</div>
+
+      <button class="nav-item active" id="homeBtn">
+        <span>⌂</span> Gaming Assistant
+      </button>
+
+      <button class="nav-item" id="newChatBtn">
+        <span>＋</span> New Chat
+      </button>
+
+      <div class="side-label">QUICK GAMING</div>
+
+      <button class="nav-item prompt-btn" data-prompt="Give me 5 beginner gaming tips.">
+        <span>⚡</span> Gaming Tips
+      </button>
+
+      <button class="nav-item prompt-btn" data-prompt="Recommend games based on my profile.">
+        <span>✦</span> Game Finder
+      </button>
+
+      <button class="nav-item prompt-btn" data-prompt="Create a gaming improvement plan for me.">
+        <span>🏆</span> Gaming Coach
+      </button>
+
+      <div class="profile-card">
+
+        <div class="profile-heading">
+          <div class="avatar">👾</div>
+          <div>
+            <strong>My Gamer Profile</strong>
+            <small>Personalize your AI</small>
+          </div>
+        </div>
+
+        <label for="favoriteGame">Favorite Game</label>
+        <select id="favoriteGame">
+          <option>GTA V</option>
+          <option>PUBG</option>
+          <option>Free Fire</option>
+          <option>Valorant</option>
+          <option>Minecraft</option>
+          <option>Other</option>
+        </select>
+
+        <label for="experience">Experience</label>
+        <select id="experience">
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Pro</option>
+        </select>
+
+        <label for="platform">Gaming Platform</label>
+        <select id="platform">
+          <option>PC</option>
+          <option>Mobile</option>
+          <option>PlayStation</option>
+          <option>Xbox</option>
+        </select>
+
+        <label for="genre">Preferred Genre</label>
+        <select id="genre">
+          <option>Action</option>
+          <option>Adventure</option>
+          <option>Battle Royale</option>
+          <option>Racing</option>
+          <option>Strategy</option>
+          <option>Open World</option>
+        </select>
+
+        <button class="save-profile" id="saveProfile">
+          Save Gamer Profile
+        </button>
+
+        <p id="profileStatus"></p>
+
+      </div>
+
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span>
+        GameMate AI Online
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <header class="topbar">
+        <div>
+          <h3>Gaming Assistant</h3>
+          <p>Your personal AI gaming companion</p>
+        </div>
+
+        <div class="top-right">
+          <span class="status"><i></i> AI Connected</span>
+          <div class="top-avatar">👾</div>
+        </div>
+      </header>
+
+      <section class="chat-section">
+
+        <div class="welcome" id="welcome">
+
+          <div class="welcome-icon">🎮</div>
+
+          <span class="welcome-tag">YOUR PERSONAL GAMING AI</span>
+
+          <h1>Level Up Your<br><span>Gaming Experience.</span></h1>
+
+          <p>
+            Ask questions, discover new games, learn strategies
+            and become a better gamer with GameMate AI.
+          </p>
+
+          <div class="suggestions">
+
+            <button class="suggestion" data-prompt="Give me the best beginner tips for GTA V.">
+              <span>🚗</span>
+              <strong>GTA V Tips</strong>
+              <small>Improve your gameplay</small>
+            </button>
+
+            <button class="suggestion" data-prompt="Recommend 5 exciting mobile games.">
+              <span>📱</span>
+              <strong>Find Games</strong>
+              <small>Discover new games</small>
+            </button>
+
+            <button class="suggestion" data-prompt="How can I improve my gaming skills?">
+              <span>🏆</span>
+              <strong>Gaming Coach</strong>
+              <small>Build your skills</small>
+            </button>
+
+            <button class="suggestion" data-prompt="Create a 7-day gaming practice plan.">
+              <span>⚡</span>
+              <strong>Daily Missions</strong>
+              <small>Train like a pro</small>
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+        <div class="typing" id="typing" hidden>
+          <span></span><span></span><span></span>
+          GameMate is thinking...
+        </div>
+
+      </section>
+
+      <!-- INPUT AREA -->
+      <footer class="chat-footer">
+
+        <div class="input-box">
+
+          <textarea
+            id="userInput"
+            rows="1"
+            maxlength="4000"
+            placeholder="Ask GameMate anything about gaming..."
+          ></textarea>
+
+          <button id="sendBtn" class="send-btn" aria-label="Send message">
+            ➤
+          </button>
+
+        </div>
+
+        <div class="footer-info">
+          <span>⚡ Powered by Groq AI</span>
+          <span>GameMate AI can make mistakes. Verify important information.</span>
+        </div>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
